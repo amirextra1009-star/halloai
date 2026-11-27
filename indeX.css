@@ -1,0 +1,17 @@
+h1{
+    color:teal;
+    text-align: center;
+    font-family: unset;
+}
+button{
+    color: red;
+    background-color: aqua;
+}
+p{
+    color: rgb(255,0,0);
+}
+div{
+    color: black;
+    text-decoration:none;
+    font-weight: bolder;
+}
